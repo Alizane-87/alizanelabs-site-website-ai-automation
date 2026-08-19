@@ -1,9 +1,7 @@
 # Alizane Labs website
 
-Marketing site for Alizane Labs and the Restoration Emergency Engine — Verified
-Dispatch Assurance for independent US restoration companies.
+Website and AI Automation
 
-Next.js (App Router) · TypeScript · Tailwind CSS v4 · deployed on Vercel.
 
 ## Local development
 
